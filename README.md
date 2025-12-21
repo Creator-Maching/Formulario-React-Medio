@@ -28,5 +28,7 @@ O projeto também demonstra:
 - Styled Components
 
 
-```bash
-git clone https://github.com/Creator-Maching/Formulario-React-Medio.git
+## Site (Responsivo)
+
+link: https://creator-maching.github.io/Formulario-React-Medio/
+
